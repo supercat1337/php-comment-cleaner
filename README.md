@@ -23,7 +23,7 @@ A powerful command-line utility for removing comments from PHP source code while
 
 ```bash
 # Clone the repository or download the script
-git clone https://github.com/yourusername/php-comment-cleaner.git
+git clone https://github.com/super cat1337/php-comment-cleaner.git
 cd php-comment-cleaner
 
 # Make the script executable (optional)
